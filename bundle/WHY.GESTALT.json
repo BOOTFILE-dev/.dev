@@ -1,0 +1,59 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "why",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "Why build a plugin on it"
+  },
+  {
+   "type": "text",
+   "body": "A plugin is a Rust workspace with one job. It gets these laws for free, and every one of them holds on this page."
+  },
+  {
+   "type": "pair",
+   "key": "PINNED",
+   "values": [
+    "each plugin taken by revision, one revision of each in the lock",
+    "a bump is one commit"
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "PORTS",
+   "values": [
+    "what a plugin needs is a port its host fills with a value",
+    "no plugin ever names its host"
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "CASES",
+   "values": [
+    "every decision is a case first",
+    "Lean proves it, and the Rust agrees on every case"
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "LETTERS",
+   "values": [
+    "everything a plugin says is a GESTALT letter",
+    "one format for a terminal, a desktop, a voice and this page"
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "SUPERVISED",
+   "values": [
+    "QUINE watches each repository",
+    "it commits only what the laws hold green, and ships only what it attested"
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

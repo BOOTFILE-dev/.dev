@@ -1,0 +1,35 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "start",
+ "PREFIX": "pending",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "Start one"
+  },
+  {
+   "type": "text",
+   "body": "Every plugin shares one layout, so a kernel can pin it the day it exists."
+  },
+  {
+   "type": "code",
+   "body": "crates/<package>/   its code, one test binary per crate\nlean/               its proofs\ndocs/               its decisions\nREADME.md\nrust-toolchain.toml"
+  },
+  {
+   "type": "pair",
+   "key": "NOT YET OPEN",
+   "values": [
+    "the plugins' repositories are private today",
+    "the template, and the steps to have a kernel pin it, open with them"
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Follow them as they open: github.com/BOOTFILE-dev"
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}
